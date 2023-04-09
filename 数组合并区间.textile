@@ -18,6 +18,3 @@ public:
         return merged;
     }
 };
-
-
-链接：https://leetcode.cn/problems/merge-intervals/solutions/203562/he-bing-qu-jian-by-leetcode-solution/
