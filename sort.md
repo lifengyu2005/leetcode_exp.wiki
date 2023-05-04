@@ -4,10 +4,12 @@
 # 1、冒泡排序
 
 void Swap(int *a, int *b) {
+
     int tmp = *a;
     *a = *b;
     *b = tmp;
 }
+
 //每次找到一个最大的放在最后
 void BubbleSort(int n, int *a) {             // (1)
     bool swapped;
