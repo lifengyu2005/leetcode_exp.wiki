@@ -1,4 +1,5 @@
 # 1、冒泡排序
+
 void Swap(int *a, int *b) {
     int tmp = *a;
     *a = *b;
@@ -23,6 +24,7 @@ void BubbleSort(int n, int *a) {             // (1)
 ====================================================================================
 
 # 2 选择排序
+
 //选择一个最小的放在i的位置
 void selectionSort(int arr[], int n) {
     for (int i = 0; i < n-1; i++) {
@@ -37,6 +39,7 @@ void selectionSort(int arr[], int n) {
 }
 
 # 3、插入排序
+
 //划分左右两个序列，左边是排序好的，右边是未排序，不停的把右边最小的值放在左边排序好的序列中
 void insertionSort(int arr[], int n) {
     for (int i = 1; i < n; i++) {
@@ -52,6 +55,7 @@ void insertionSort(int arr[], int n) {
 }
 
 # 4、快速排序
+
 从第一个i=0 开始把数组分两部分，大于它的放右边，小于它的放左边，找到i=0的值放的位置，这轮循环结束； 每次找到一个序号放的位置，递归处理即可
 public class QuickSort {
     private static void quickSort(int[] array, int low, int high) {
@@ -89,6 +93,7 @@ public class QuickSort {
 }
 
 # 5 折半查找
+
 
 int binarySearch(vector<int>& nums, int target) {
     int left = 0, right = nums.size() - 1;
