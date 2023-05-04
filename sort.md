@@ -12,6 +12,7 @@ void Swap(int *a, int *b) {
 
 //每次找到一个最大的放在最后
 void BubbleSort(int n, int *a) {             // (1)
+
     bool swapped;
     int last = n;
     do {
@@ -32,6 +33,7 @@ void BubbleSort(int n, int *a) {             // (1)
 
 //选择一个最小的放在i的位置
 void selectionSort(int arr[], int n) {
+
     for (int i = 0; i < n-1; i++) {
         int min_index = i;
         for (int j = i+1; j < n; j++) {
@@ -47,6 +49,7 @@ void selectionSort(int arr[], int n) {
 
 //划分左右两个序列，左边是排序好的，右边是未排序，不停的把右边最小的值放在左边排序好的序列中
 void insertionSort(int arr[], int n) {
+
     for (int i = 1; i < n; i++) {
         int key = arr[i];
         int j = i - 1;
@@ -63,7 +66,9 @@ void insertionSort(int arr[], int n) {
 
 从第一个i=0 开始把数组分两部分，大于它的放右边，小于它的放左边，找到i=0的值放的位置，这轮循环结束； 每次找到一个序号放的位置，递归处理即可
 public class QuickSort {
+
     private static void quickSort(int[] array, int low, int high) {
+
         if (low >= high) {
             return;
         }
@@ -101,6 +106,7 @@ public class QuickSort {
 
 
 int binarySearch(vector<int>& nums, int target) {
+
     int left = 0, right = nums.size() - 1;
     while (left <= right) {
         int mid = left + (right - left) / 2;
